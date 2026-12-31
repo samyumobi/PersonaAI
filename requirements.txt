@@ -1,0 +1,7 @@
+
+langchain
+langchain-google-genai
+python-dotenv
+jupyter
+ipython
+rich
